@@ -1,0 +1,83 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="ksLarH5LSq6JFenSjmnq">
+    <mxGraphModel dx="1201" dy="232" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="3NOemLU7WxeMRqCKhMCc-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fontStyle=1;" value="Система управления производственной линией" vertex="1">
+          <mxGeometry height="380" width="480" x="-16.159420289855007" y="58.56521739130437" as="geometry" />
+        </mxCell>
+        <mxCell id="3NOemLU7WxeMRqCKhMCc-2" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Технолог" vertex="1">
+          <mxGeometry height="60" width="30" x="-186.159420289855" y="178.56521739130437" as="geometry" />
+        </mxCell>
+        <mxCell id="3NOemLU7WxeMRqCKhMCc-3" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Инженер по ТО" vertex="1">
+          <mxGeometry height="60" width="30" x="523.840579710145" y="278.5652173913044" as="geometry" />
+        </mxCell>
+        <mxCell id="3NOemLU7WxeMRqCKhMCc-4" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Настроить производственную линию" vertex="1">
+          <mxGeometry height="50" width="180" x="23.840579710144993" y="98.56521739130437" as="geometry" />
+        </mxCell>
+        <mxCell id="3NOemLU7WxeMRqCKhMCc-5" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Запустить симуляцию" vertex="1">
+          <mxGeometry height="50" width="180" x="233.840579710145" y="98.56521739130437" as="geometry" />
+        </mxCell>
+        <mxCell id="3NOemLU7WxeMRqCKhMCc-6" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Наблюдать за линией" vertex="1">
+          <mxGeometry height="50" width="180" x="23.840579710144993" y="178.56521739130437" as="geometry" />
+        </mxCell>
+        <mxCell id="3NOemLU7WxeMRqCKhMCc-7" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Получить отчёт о выпуске" vertex="1">
+          <mxGeometry height="50" width="180" x="233.840579710145" y="178.56521739130437" as="geometry" />
+        </mxCell>
+        <mxCell id="3NOemLU7WxeMRqCKhMCc-8" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Остановить станок на ТО" vertex="1">
+          <mxGeometry height="50" width="180" x="23.840579710144993" y="258.5652173913044" as="geometry" />
+        </mxCell>
+        <mxCell id="3NOemLU7WxeMRqCKhMCc-9" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Провести ТО станка" vertex="1">
+          <mxGeometry height="50" width="180" x="233.840579710145" y="258.5652173913044" as="geometry" />
+        </mxCell>
+        <mxCell id="3NOemLU7WxeMRqCKhMCc-10" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Проверить готовность линии" vertex="1">
+          <mxGeometry height="50" width="200" x="123.840579710145" y="348.5652173913044" as="geometry" />
+        </mxCell>
+        <mxCell id="3NOemLU7WxeMRqCKhMCc-11" edge="1" parent="1" source="3NOemLU7WxeMRqCKhMCc-2" style="endArrow=none;html=1;rounded=0;" target="3NOemLU7WxeMRqCKhMCc-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NOemLU7WxeMRqCKhMCc-12" edge="1" parent="1" source="3NOemLU7WxeMRqCKhMCc-2" style="endArrow=none;html=1;rounded=0;" target="3NOemLU7WxeMRqCKhMCc-5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NOemLU7WxeMRqCKhMCc-13" edge="1" parent="1" source="3NOemLU7WxeMRqCKhMCc-2" style="endArrow=none;html=1;rounded=0;" target="3NOemLU7WxeMRqCKhMCc-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NOemLU7WxeMRqCKhMCc-14" edge="1" parent="1" source="3NOemLU7WxeMRqCKhMCc-2" style="endArrow=none;html=1;rounded=0;" target="3NOemLU7WxeMRqCKhMCc-7" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="123.840579710145" y="168.56521739130437" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3NOemLU7WxeMRqCKhMCc-15" edge="1" parent="1" source="3NOemLU7WxeMRqCKhMCc-2" style="endArrow=none;html=1;rounded=0;" target="3NOemLU7WxeMRqCKhMCc-8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NOemLU7WxeMRqCKhMCc-16" edge="1" parent="1" source="3NOemLU7WxeMRqCKhMCc-3" style="endArrow=none;html=1;rounded=0;" target="3NOemLU7WxeMRqCKhMCc-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NOemLU7WxeMRqCKhMCc-17" edge="1" parent="1" source="3NOemLU7WxeMRqCKhMCc-4" style="endArrow=open;dashed=1;html=1;rounded=0;" target="3NOemLU7WxeMRqCKhMCc-10" value="«include»">
+          <mxGeometry relative="1" x="0.1296" y="-8" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="203.840579710145" y="168.56521739130437" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3NOemLU7WxeMRqCKhMCc-18" edge="1" parent="1" source="3NOemLU7WxeMRqCKhMCc-5" style="endArrow=open;dashed=1;html=1;rounded=0;" target="3NOemLU7WxeMRqCKhMCc-10" value="«include»">
+          <mxGeometry relative="1" x="0.0448" y="13" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="233.840579710145" y="168.56521739130437" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3NOemLU7WxeMRqCKhMCc-19" edge="1" parent="1" source="3NOemLU7WxeMRqCKhMCc-8" style="endArrow=open;dashed=1;html=1;rounded=0;startArrow=none;startFill=0;endFill=0;" target="3NOemLU7WxeMRqCKhMCc-6" value="«extend»{обнаружен износ или сбой}">
+          <mxGeometry relative="1" x="0.3333" y="30" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
